@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head >
+	<title> My profile </title>
+</head>
+<body bgcolor="white">
+
+
+<div style="text-align:center;">
+	<img src="kima.jpg"  height="150" width="100">
+		<h1>RAYVON KIMATA </h1>
+	<h2> Aspiring Web Designer </h2>
+<hr>
+<h3 > About Me</h3
+		
+<p > My name is Rayvon kimata, a student at KCA Universiy, currently doing a Diploma course in Business Information Technology (DBIT). I love playing basketball.I love coding as well. I am really working hard.
+</p>
+<h4> Career Objective </h4>
+<p> My goal is to continuously improve my Technical abilities and eventually become a proficient web developer creating impactful and innovative web solutions. </p>
+<h5> Educational Background</h5>
+<ul>
+	<li> DIPLOMA IN BUSINESS INFORMATION TECHNOLOGY</li>
+	<li>Certificate in Business IT </li>
+</ul>
+<h3>A video description  of myself</h3>
+<video width="500px" height="400px" controls="controls">
+<source src="kimaa.mp4"type="video/mp4">
+</video>
+<Marquee behavior="scroll"> kimataaa </Marquee>
+</div>
+
+<h4></h4>
+</body>
+<button> Get In Touch</button>
+<Marquee behavior="scroll"scrollamount="5px"><b> A profile of Kimataa </b></Marquee>
+</html>

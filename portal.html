@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>School Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styli.css">
+</head>
+<body>
+    <nav>
+        <marquee behavior="alternate">
+            <header><h1>Welcome to Adreanvilla Academy, among the top best education offering services. Unlock Your Academic Potential.</h1></header>
+        </marquee>
+        <a href="adrean.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+        <a href="portal.html">Portal</a>
+        <a href="E-library.html">E-library</a>
+        <a href="Academic Schedules.html">Academic Schedules</a>
+    </nav>
+    <center> <h1>Student Portal</h1> </center>
+    <form action="register.php" method="POST" onsubmit="return validateForm()">
+        <div class="container">
+            <label>Username: </label>
+            <input type="text" placeholder="Enter Username" name="username" required>
+            <label>Password: </label>
+            <input type="password" placeholder="Enter Password" name="password" required>
+            <div class="form-group">
+                <label for="student_id">Student ID: </label>
+                <input type="text" id="student_id" name="student_id" required>
+            </div>
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+            <fieldset>
+                <legend>Email and Password</legend>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm_password">Re-enter Password:</label>
+                    <input type="password" id="confirm_password" name="confirm_password" required>
+                </div>
+            </fieldset>
+            <div class="form-group">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="qualification">Qualification:</label>
+                <select id="qualification" name="qualification" required>
+                    <option value="">Select Qualification</option>
+                    <option value="High School">High School</option>
+                    <option value="Bachelor's Degree">Bachelor's Degree</option>
+                    <option value="Master's Degree">Master's Degree</option>
+                    <option value="Ph.D.">Ph.D.</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="school">School:</label>
+                <select id="school" name="school" required>
+                    <option value="">Select School</option>
+                    <option value="SoB">School of Business (SoB)</option>
+                    <option value="SoT">School of Technology (SoT)</option>
+                    <option value="SEASS">School of Education Arts and Social Sciences (SEASS)</option>
+                    <option value="KCAU PTTI">KCAU Professional and Technical Training Institute (KCAU PTTI)</option>
+                </select>
+            </div>
+            <button type="submit">Register</button>
+            <input type="checkbox" checked="checked"> Remember me
+            <button type="button" class="cancelbtn">Cancel</button>
+            Forgot <a href="#">password?</a>
+        </div>
+    </form>
+    <script>
+        function validateForm() {
+            var password = document.getElementById("password").value;
+            var confirm_password = document.getElementById("confirm_password").value;
+            if (password !== confirm_password) {
+                alert("Passwords do not match");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</body>
+</html>

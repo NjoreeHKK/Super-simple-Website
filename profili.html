@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brian Korir - Professional Profile</title>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #343a40;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            text-align: center;
+            padding: 4em 0;
+            position: relative;
+        }
+
+        .profile-image {
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            width: 150px;
+            border-radius: 50%;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            border: 5px solid white;
+            object-fit: cover;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 3em auto;
+            padding: 2em;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 2em;
+        }
+
+        .video-container, .about-container {
+            padding: 2em;
+        }
+
+        .video-container h2, .about-container h2 {
+            color: #3498db;
+            border-bottom: 3px solid #e1e1e1;
+            padding-bottom: 0.8em;
+            margin-bottom: 1.5em;
+            font-weight: 600;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-container p {
+            margin-bottom: 1.2em;
+            font-size: 1.1em;
+            color: #495057;
+            text-align: justify;
+        }
+
+        .marquee-container {
+            background-color: #e3f2fd;
+            padding: 1em 0;
+            text-align: center;
+            border-top: 1px solid #d0d0d0;
+        }
+
+        marquee {
+            font-weight: 500;
+            color: #3498db;
+        }
+
+        .contact-button {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            text-decoration: none;
+            background-color: #2ecc71;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .contact-button:hover {
+            background-color: #27ae60;
+        }
+
+        .contact-info {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+
+        .contact-info button {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Gallery Styles */
+        .gallery {
+            padding: 2em;
+        }
+
+        .gallery h2 {
+            color: #3498db;
+            border-bottom: 3px solid #e1e1e1;
+            padding-bottom: 0.8em;
+            margin-bottom: 1.5em;
+            font-weight: 600;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5em;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+
+        .gallery-item img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures images fill the container */
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1001;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain; /* Ensures the image fits within the modal */
+        }
+
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #bbb;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <img src="la.jpg" class="profile-image" alt="Brian Korir Profile">
+        <h1>Brian Korir</h1>
+        <button class="contact-button" onclick="showContact()">Contact Me</button>
+    </header>
+
+    <div class="container">
+        <div class="video-container">
+            <h2>Professional Showcase</h2>
+            <video controls>
+                <source src="sa.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="about-container">
+            <h2>About Me</h2>
+            <p>
+                As a dedicated student at KCA University, I am currently immersed in the dynamic field of Business Information Technology, pursuing a Diploma with a strong focus on practical application and innovative solutions. My academic journey is driven by a passion for leveraging technology to enhance business operations and streamline processes.
+            </p>
+            <p>
+                My commitment extends beyond the classroom, as I actively seek opportunities to apply theoretical knowledge to real-world scenarios. I possess a keen interest in software development, database management, and network administration, always eager to expand my skill set and stay abreast of the latest technological advancements.
+            </p>
+            <p>
+                I am a firm believer in continuous learning and professional development. My goal is to contribute significantly to the tech industry by fostering innovation and efficiency. I am open to collaborative projects and networking opportunities that allow me to grow and contribute to meaningful endeavors.
+            </p>
+            <p id="contact">
+                Feel free to reach out for collaborations or discussions on technology and business solutions.
+            </p>
+        </div>
+    </div>
+
+    <div class="marquee-container">
+        <marquee behavior="alternate" direction="left" scrollamount="6">
+            Connecting Technology and Business for a Better Future.
+        </marquee>
+    </div>
+
+    <div id="contactInfo" class="contact-info">
+        <p>Email: brian.korir@gmail.com</p>
+        <p>Phone: +254 716699080</p>
+        <p>Area of specialization: Web developer</p>
+        <button onclick="hideContact()">Close</button>
+    </div>
+<h1>My hobbies </h1>
+<p>
+    Beyond my academic and professional pursuits, I find balance and inspiration in a variety of hobbies. I am an avid enthusiast of technology trends, always eager to explore the latest gadgets and software. I enjoy spending time outdoors, whether it's hiking through scenic trails or simply unwinding in nature. Additionally, I have a passion for photography, capturing moments and perspectives that reflect the beauty of the world around us. These hobbies not only provide a welcome respite from my studies but also fuel my creativity and problem-solving skills, which I believe are essential in the tech industry.
+</p>
+    <section class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="al.jpg" alt="Photo 1" onclick="openModal('al.jpg')">
+            </div>
+            <div class="gallery-item">
+                <img src="da.jpg" alt="Photo 2" onclick="openModal('da.jpg')">
+            </div>
+            <div class="gallery-item">
+                <img src="My Gee.jpg" alt="Photo 3" onclick="openModal('My Gee.jpg')">
+            </div>
+            <div class="gallery-item">
+                <img src="Bryo.jpg" alt="Photo 4" onclick="openModal('Bryo.jpg')">
+            </div>
+        </div>
+    </section>
+
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="img01">
+    </div>
+<a href="departments.html" class="go-back-button">Go Back to Profiles</a>
+    <script>
+        function showContact() {
+            document.getElementById('contactInfo').style.display = 'block';
+        }
+
+        function hideContact() {
+            document.getElementById('contactInfo').style.display = 'none';
+        }
+
+        function openModal(imgSrc) {
+            var modal = document.getElementById("myModal");
+            var modalImg = document.getElementById("img01");
+            modal.style.display = "block";
+            modalImg.src = imgSrc;
+        }
+
+        function closeModal() {
+            var modal = document.getElementById("myModal");
+            modal.style.display = "none";
+        }
+    </script>
+
+</body>
+</html>

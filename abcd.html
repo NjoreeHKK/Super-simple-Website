@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty - [School Name]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Faculty Profiles</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="departments.html">Departments</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+            <a href="faculty.html">Faculty</a>
+        </nav>
+    </header>
+    <main>
+        <section class="profile">
+            <img src="images/teacher1.jpg" alt="Teacher 1 Profile" class="profile-image">
+            <h2>Professor [Teacher Name]</h2>
+            <p>Subject: Mathematics</p>
+            <p>Years of Experience: 10</p>
+            <p>Followers: <span id="teacher1-followers">500</span></p>
+            <button onclick="increaseFollowers('teacher1-followers')">Follow</button>
+        </section>
+        <section class="profile">
+            <img src="images/teacher2.jpg" alt="Teacher 2 Profile" class="profile-image">
+            <h2>Professor [Teacher Name]</h2>
+            <p>Subject: Science</p>
+            <p>Years of Experience: 15</p>
+            <p>Followers: <span id="teacher2-followers">750</span></p>
+            <button onclick="increaseFollowers('teacher2-followers')">Follow</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; [Year] [School Name]</p>
+    </footer>
+    <script>
+        function increaseFollowers(elementId) {
+            let followersElement = document.getElementById(elementId);
+            let currentFollowers = parseInt(followersElement.textContent);
+            followersElement.textContent = currentFollowers + 1;
+        }
+    </script>
+</body>
+</html>
